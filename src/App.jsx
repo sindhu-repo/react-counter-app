@@ -6,7 +6,7 @@ function App() {
   return (
     <>
     <div className="container">
-      <h1 id='title'>Counter App</h1>
+      <h1 id='title'>React Counter App</h1>
       <label>{count}</label>
       <div className="controls">
         <button onClick={(e) => setCount((c) => c - 1)}>Decrement</button>
