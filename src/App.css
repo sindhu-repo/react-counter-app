@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #dceeff, #c1d3ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.container {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+#title {
+  margin-bottom: 1rem;
+  font-size: 3rem;
+  color: #333;
+}
+
+label {
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: #2b2b2b;
+  margin-bottom: 1.5rem;
+  display: block;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;  /* 👈 Fix added for centering */
+  gap: 1rem;
+}
+
+.controls button {
+  width: 150px;
+  padding: 0.8rem 1rem;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  background-color: cornflowerblue;
+  color: white;
+  font-weight: 600;
+}
+
+.controls button:hover {
+  opacity: 0.9;
+}
+
+@media (min-width: 500px) {
+  .controls {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+  }
+
+  .controls button {
+    flex: 1;
+    width: auto;
+  }
+}
